@@ -1,0 +1,16 @@
+{
+  "symbols": ["EURUSD=X", "GBPUSD=X", "USDJPY=X"],
+
+  "expiry": 3,
+  "seq_len": 30,
+
+  "min_confidence": 0.65,
+
+  "starting_balance": 1000,
+
+  "risk_per_trade": 0.02,
+
+  "retrain_interval": 1800,
+
+  "mode": "paper"
+}

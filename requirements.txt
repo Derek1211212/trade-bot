@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+ta
+requests
+matplotlib
+flask
+torch
